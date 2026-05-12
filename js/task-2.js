@@ -2,7 +2,7 @@ function makeArray(firstArray, secondArray, maxLength) {
   return firstArray.concat(secondArray).slice(0, maxLength);
 /*  alternative solution
   const len = (firstArray.length < maxLength) ? maxLength - firstArray.length : 0;
-  return = firstArray.slice(0, maxLength).concat(secondArray.slice(0, len));
+  return firstArray.slice(0, maxLength).concat(secondArray.slice(0, len));
 */
 }
 
